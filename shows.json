@@ -71,6 +71,15 @@
       "city": "Long Beach",
       "region": "CA",
       "tickets": ""
+    },
+    {
+      "date": "2026-12-30",
+      "time": "1930",
+      "show": "Whacky Wednesday",
+      "venue": "Flappers",
+      "city": "Burbank",
+      "region": "CA",
+      "tickets": "https://flapperscomedy.com/shows/?event_id=78067"
     }
   ]
 }
