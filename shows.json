@@ -25,13 +25,13 @@
       "venue": "Flappers",
       "city": "Burbank",
       "region": "CA",
-      "tickets": ""
+      "tickets": "https://www.flapperscomedy.com/site/shows.php?event_id=77572"
     },
     {
       "date": "2026-12-09",
-      "time": "",
+      "time": "2000",
       "show": "Vet Show",
-      "venue": "TBD",
+      "venue": "American Legion Post 139",
       "city": "Alhambra",
       "region": "CA",
       "tickets": ""
