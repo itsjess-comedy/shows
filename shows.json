@@ -1,15 +1,6 @@
 {
   "shows": [
     {
-      "date": "2026-11-27",
-      "time": "1900",
-      "show": "Rock Gal Show",
-      "venue": "Rock Gallery",
-      "city": "Palm Springs",
-      "region": "CA",
-      "tickets": "https://www.eventbrite.com/e/the-rock-gallery-comedy-series-tickets-2001246148101?aff=ebdsshcopyurl&utm-campaign=social&utm-content=attendeeshare&utm-medium=discovery&utm-source=cp&utm-term=listing"
-    },
-    {
       "date": "2026-12-05",
       "time": "1900",
       "show": "Kensington",
