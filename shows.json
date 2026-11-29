@@ -55,6 +55,15 @@
       "tickets": "https://flapperscomedy.com/shows/?event_id=78067"
     },
     {
+      "date": "2027-01-16",
+      "time": "1900",
+      "show": "Animated Comedy",
+      "venue": "Astronaut City",
+      "city": "Arcadia",
+      "region": "CA",
+      "tickets": ""
+    },
+    {
       "date": "2027-01-30",
       "time": "1900",
       "show": "Alphabet Comedy",
