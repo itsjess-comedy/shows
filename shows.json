@@ -46,15 +46,6 @@
       "tickets": ""
     },
     {
-      "date": "2026-12-19",
-      "time": "1900",
-      "show": "Alphabet Comedy",
-      "venue": "Bixby Knolls",
-      "city": "Long Beach",
-      "region": "CA",
-      "tickets": ""
-    },
-    {
       "date": "2026-12-30",
       "time": "1930",
       "show": "Whacky Wednesday",
@@ -62,6 +53,15 @@
       "city": "Burbank",
       "region": "CA",
       "tickets": "https://flapperscomedy.com/shows/?event_id=78067"
+    },
+    {
+      "date": "2027-01-30",
+      "time": "1900",
+      "show": "Alphabet Comedy",
+      "venue": "Bixby Knolls",
+      "city": "Long Beach",
+      "region": "CA",
+      "tickets": ""
     }
   ]
 }
