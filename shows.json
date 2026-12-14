@@ -11,7 +11,7 @@
     },
     {
       "date": "2026-12-21",
-      "time": "",
+      "time": "1945",
       "show": "Drunk on Boba",
       "venue": "Rhythm & Bleu",
       "city": "Los Angeles",
@@ -42,6 +42,15 @@
       "show": "Alphabet Comedy",
       "venue": "Bixby Knolls",
       "city": "Long Beach",
+      "region": "CA",
+      "tickets": ""
+    },
+    {
+      "date": "2027-01-27",
+      "time": "1830",
+      "show": "Hiss-terical Comedy",
+      "venue": "Catfé",
+      "city": "Santa Clarita",
       "region": "CA",
       "tickets": ""
     }
