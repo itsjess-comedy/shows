@@ -16,7 +16,7 @@
       "venue": "Astronaut City",
       "city": "Arcadia",
       "region": "CA",
-      "tickets": ""
+      "tickets": "https://www.eventbrite.com/e/animated-comedy-standup-showcase-tickets-2007962176924"
     },
     {
       "date": "2027-01-23",
@@ -35,6 +35,15 @@
       "city": "Santa Clarita",
       "region": "CA",
       "tickets": "https://ecom.roller.app/catfe/checkout/en-us/product/1967794?date=2027-01-27"
+    },
+    {
+      "date": "2027-02-08",
+      "time": "",
+      "show": "SUNY Oneonta",
+      "venue": "SUNY Oneonta",
+      "city": "Oneonta",
+      "region": "NY",
+      "tickets": ""
     }
   ]
 }
